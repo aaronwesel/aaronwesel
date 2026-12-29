@@ -4,7 +4,7 @@
 
 Lakewood, NJ · [aaron@bulkbuys.net](mailto:aaron@bulkbuys.net) · 646-879-7251
 
-[Portfolio](https://aaronwesel.github.io) · [Resume](https://aaronwesel.github.io/resume.pdf) · [Credly](https://www.credly.com/users/aaron-wesel/badges) · [GitHub](https://github.com/aaronwesel)
+[Portfolio](https://aaronwesel.github.io) · [Resume](https://aaronwesel.github.io/resume.pdf) · [Credly](https://www.credly.com/users/aaron-wesel/badges) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/aaronwesel-1611) · [GitHub](https://github.com/aaronwesel)
 
 ---
 
@@ -21,7 +21,7 @@ Today I architect and operate a multi-tenant communications platform (Laravel, P
 - **IBM Certified Cybersecurity Architect**
 - **IBM Cybersecurity Certificate**
 
-Verify badges: [credly.com/users/aaron-wesel](https://www.credly.com/users/aaron-wesel/badges)
+Verify badges: [credly.com/users/aaron-wesel](https://www.credly.com/users/aaron-wesel/badges) · Microsoft Learn: [learn.microsoft.com/en-us/users/aaronwesel-1611](https://learn.microsoft.com/en-us/users/aaronwesel-1611)
 
 ## Focus areas
 
