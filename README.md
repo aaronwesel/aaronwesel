@@ -4,7 +4,7 @@
 
 Lakewood, NJ · [aaron@bulkbuys.net](mailto:aaron@bulkbuys.net) · 646-879-7251
 
-[Portfolio](https://aaronwesel.github.io) · [Resume](https://aaronwesel.github.io/resume.pdf) · [Credly](https://www.credly.com/users/aaron-wesel/badges) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/aaronwesel-1611) · [GitHub](https://github.com/aaronwesel)
+[Portfolio](https://aaronwesel.github.io) · [Resume](https://aaronwesel.github.io/resume.pdf) · [Credly](https://www.credly.com/users/aaron-wesel/badges) · [Microsoft SC-100 Credential](https://learn.microsoft.com/api/credentials/share/en-us/AaronWesel-1611/5F45CAD4CD48BD58?sharingId=AE1442F02CB89C39) · [Microsoft SC-500 Credential](https://learn.microsoft.com/api/credentials/share/en-us/AaronWesel-1611/3F8FD82A5A7D57D4?sharingId=AE1442F02CB89C39) · [GitHub](https://github.com/aaronwesel)
 
 ---
 
@@ -21,7 +21,7 @@ Today I architect and operate a multi-tenant communications platform (Laravel, P
 - **IBM Certified Cybersecurity Architect**
 - **IBM Cybersecurity Certificate**
 
-Verify badges: [credly.com/users/aaron-wesel](https://www.credly.com/users/aaron-wesel/badges) · Microsoft Learn: [learn.microsoft.com/en-us/users/aaronwesel-1611](https://learn.microsoft.com/en-us/users/aaronwesel-1611)
+Verify badges: [credly.com/users/aaron-wesel](https://www.credly.com/users/aaron-wesel/badges) · Microsoft: [SC-100 credential](https://learn.microsoft.com/api/credentials/share/en-us/AaronWesel-1611/5F45CAD4CD48BD58?sharingId=AE1442F02CB89C39) · [SC-500 credential](https://learn.microsoft.com/api/credentials/share/en-us/AaronWesel-1611/3F8FD82A5A7D57D4?sharingId=AE1442F02CB89C39)
 
 ## Focus areas
 
